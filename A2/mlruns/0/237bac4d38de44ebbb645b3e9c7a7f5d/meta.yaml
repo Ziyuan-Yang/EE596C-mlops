@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/yangziyuan/Desktop/uw25/eep596c/Ziyuan-Yang/A2/mlruns/0/237bac4d38de44ebbb645b3e9c7a7f5d/artifacts
+end_time: 1761175167889
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 237bac4d38de44ebbb645b3e9c7a7f5d
+run_name: languid-smelt-521
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1761175166229
+status: 3
+tags: []
+user_id: yangziyuan
