@@ -1,6 +1,8 @@
 # Tracking ML Jobs
 
-Repository for EEP 596 C Assignment 2: Tracking ML Jobs. This assignment set up the MLFlow model registry in MLflow and modify serving application to utilize the registry. Plus, we add testing into our application and the deployment pipeline. 
+Repository for Part 2: Tracking ML Jobs. 
+
+This part set up the MLFlow model registry in MLflow and modify serving application to utilize the registry. Plus, we add testing into our application and the deployment pipeline. 
 
 ## File Structure
 

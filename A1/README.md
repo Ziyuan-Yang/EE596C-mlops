@@ -1,6 +1,6 @@
 # First MLOPs Pipleline
 
-Repository for EEP 596 C Assignment 1: First MLOps Pipeline.
+Repository for Part 1: First MLOps Pipeline.
 
 For check convenience, **the AWS service url**: http://44.220.156.6/docs (still open yet).
 

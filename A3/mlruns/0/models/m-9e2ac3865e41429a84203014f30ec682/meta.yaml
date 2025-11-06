@@ -1,0 +1,10 @@
+artifact_location: file:///Users/yangziyuan/Desktop/uw25/eep596c/Ziyuan-Yang/A2/mlruns/0/models/m-9e2ac3865e41429a84203014f30ec682/artifacts
+creation_timestamp: 1761175166324
+experiment_id: '0'
+last_updated_timestamp: 1761175167881
+model_id: m-9e2ac3865e41429a84203014f30ec682
+model_type: null
+name: sklearn_model
+source_run_id: 237bac4d38de44ebbb645b3e9c7a7f5d
+status: 2
+status_message: null

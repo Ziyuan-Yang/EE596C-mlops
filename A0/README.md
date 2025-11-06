@@ -1,6 +1,6 @@
 # A0: Build a Linear Regression model
 
-Repository for EEP 596 C Assignment 0: Build a Linear Regression model.
+Repository for Part 0: Build a Linear Regression model.
 
 ## File Structure
 
